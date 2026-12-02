@@ -18,7 +18,8 @@ export function HomeRoute() {
   const { t } = useTranslation();
   return (
     <>
-      <title>{t("titles.labs")}</title>
+      {/* The guide's front page: the title search results and shared links show. */}
+      <title>{t("titles.home")}</title>
       <LabsHome />
     </>
   );

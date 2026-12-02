@@ -1,6 +1,7 @@
 {
   "app": {
     "title": "Przewodnik stanowiskowy ESP32-S3",
+    "description": "Poznaj ESP32-S3 w praktyce: laboratoria, które podłączasz i wgrywasz, symulatory na żywo, płytka 3D z wyprowadzeniami, firmware objaśniony linia po linii i czytelna karta katalogowa.",
     "loading": "Ładowanie przewodnika stanowiskowego…",
     "loadingSettings": "Ładowanie ustawień…"
   },
@@ -25,7 +26,7 @@
     "new": "Nowe"
   },
   "titles": {
-    "labs": "Ćwiczenia · Przewodnik stanowiskowy ESP32-S3",
+    "home": "Przewodnik stanowiskowy ESP32-S3 · Praktyczne laboratoria, symulatory i wyprowadzenia",
     "lesson": "{{id}} · {{title}} · Przewodnik stanowiskowy ESP32-S3",
     "code": "{{id}} kod · {{title}} · Przewodnik stanowiskowy ESP32-S3",
     "parts": "Biblioteka części · Przewodnik stanowiskowy ESP32-S3",

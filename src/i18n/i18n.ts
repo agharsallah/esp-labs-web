@@ -1,6 +1,7 @@
 import i18next, { type BackendModule, type ResourceKey } from "i18next";
 import { initReactI18next } from "react-i18next";
 import { createLogger } from "@/lib/logger";
+import { applyHead } from "./document-head";
 import { browserLanguages, localeChoiceStore } from "./locale-store";
 import { isLocale, LOCALE_INFO, type Locale, LOCALES, resolveLocale, SOURCE_LOCALE } from "./locales";
 import { CORE_NAMESPACES, DEFAULT_NAMESPACE } from "./namespaces";
@@ -34,13 +35,21 @@ export const currentLocale = (): Locale => {
   return isLocale(language) ? language : SOURCE_LOCALE;
 };
 
-/** <html lang dir>: screen readers, hyphenation, fonts (:lang) and the RTL layout follow it. */
+/**
+ * <html lang dir>: screen readers, hyphenation, fonts (:lang) and the RTL layout follow it.
+ * The title, description and canonical address follow it too, for bookmarks and search engines.
+ */
 function applyToDocument(locale: Locale): void {
   const root = document.documentElement;
   const info = LOCALE_INFO[locale];
   root.lang = info.tag;
   root.dir = info.dir;
   document.title = i18n.t("app.title", { ns: "common" });
+  applyHead(document, {
+    locale,
+    description: i18n.t("app.description", { ns: "common" }),
+    href: location.href,
+  });
 }
 
 /**

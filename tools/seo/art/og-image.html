@@ -1,0 +1,157 @@
+<!doctype html>
+<!-- The link preview (public/og-image.png), 1200 × 630. Rendered by tools/seo/render-art.ts. -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&display=block"
+    />
+    <style>
+      /* The board tokens of src/styles/tokens.css, the same in both themes. */
+      :root {
+        --pcb: #14201c;
+        --pcb-edge: #2a3a34;
+        --silk: #e9efe9;
+        --silk-dim: #8fa39a;
+        --pad: #d4a24a;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        background: var(--pcb);
+      }
+      .card {
+        position: relative;
+        width: 1200px;
+        height: 630px;
+        box-sizing: border-box;
+        padding: 72px 80px;
+        display: flex;
+        flex-direction: column;
+        color: var(--silk);
+        font-family: Archivo, system-ui, sans-serif;
+      }
+      .traces {
+        position: absolute;
+        inset: 0;
+      }
+      .eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        font: 600 22px "IBM Plex Mono", monospace;
+        letter-spacing: 0.08em;
+        color: var(--silk-dim);
+      }
+      .mark {
+        width: 52px;
+        height: 52px;
+      }
+      h1 {
+        margin: 34px 0 0;
+        font-size: 84px;
+        font-weight: 800;
+        font-stretch: 112%;
+        line-height: 0.98;
+        letter-spacing: -0.02em;
+      }
+      h1 span {
+        color: var(--pad);
+      }
+      .tagline {
+        margin: 24px 0 0;
+        font-size: 30px;
+        font-weight: 500;
+        font-stretch: 92%;
+        color: var(--silk);
+        opacity: 0.86;
+      }
+      ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        max-width: 720px;
+        margin: auto 0 0;
+        padding: 0;
+        list-style: none;
+      }
+      li {
+        padding: 8px 14px;
+        border: 2px solid var(--pcb-edge);
+        border-radius: 999px;
+        font: 500 18px "IBM Plex Mono", monospace;
+        color: var(--silk);
+        background: rgb(20 32 28 / 0.85);
+      }
+      .url {
+        position: absolute;
+        right: 80px;
+        bottom: 80px;
+        font: 600 22px "IBM Plex Mono", monospace;
+        color: var(--pad);
+      }
+      .chip {
+        position: absolute;
+        right: 92px;
+        top: 112px;
+        width: 300px;
+        height: 300px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <svg class="traces" viewBox="0 0 1200 630" aria-hidden="true">
+        <!-- Copper leaving the chip's pins (the chip sits at 808,112, 13.6 px per unit). -->
+        <g fill="none" stroke="#2a3a34" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M819 228H790L760 198M819 296H790L760 326" />
+          <path d="M924 123V70L964 30H1040M992 123V90L1032 50H1200" />
+          <path d="M924 400V440L884 480H850M992 400V450L1022 480H1080" />
+          <path d="M1096 228H1130L1170 188H1200M1096 296H1130L1170 336H1200" />
+        </g>
+        <g fill="#2a3a34">
+          <circle cx="760" cy="198" r="9" />
+          <circle cx="760" cy="326" r="9" />
+          <circle cx="1040" cy="30" r="9" />
+          <circle cx="850" cy="480" r="9" />
+          <circle cx="1080" cy="480" r="9" />
+        </g>
+      </svg>
+      <svg class="chip" viewBox="5 5 22 22" aria-hidden="true">
+        <g fill="none" stroke="#d4a24a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="10" y="10" width="12" height="12" rx="1.2" fill="#14201c" />
+          <path d="M13.5 5.8v4.2M18.5 5.8v4.2M13.5 22v4.2M18.5 22v4.2M5.8 13.5h4.2M5.8 18.5h4.2M22 13.5h4.2M22 18.5h4.2" />
+        </g>
+        <rect x="14" y="14" width="4" height="4" rx=".4" fill="#d4a24a" />
+      </svg>
+
+      <div class="eyebrow">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="1" y="1" width="30" height="30" rx="7.5" fill="#14201c" stroke="#2a3a34" stroke-width="2" />
+          <g fill="none" stroke="#d4a24a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="10" y="10" width="12" height="12" rx="1.6" />
+            <path d="M13.5 5.8v4.2M18.5 5.8v4.2M13.5 22v4.2M18.5 22v4.2M5.8 13.5h4.2M5.8 18.5h4.2M22 13.5h4.2M22 18.5h4.2" />
+          </g>
+          <rect x="14" y="14" width="4" height="4" rx=".6" fill="#d4a24a" />
+        </svg>
+        esp-labs
+      </div>
+      <h1><span>ESP32-S3</span><br />Bench Guide</h1>
+      <p class="tagline">Wire it, flash it, watch it, then read the code.</p>
+      <ul>
+        <li>32 hands-on labs</li>
+        <li>Live simulators</li>
+        <li>3D board &amp; pinout</li>
+        <li>Firmware explained</li>
+        <li>The datasheet, readable</li>
+      </ul>
+      <div class="url">esp-labs-web.vercel.app</div>
+    </div>
+  </body>
+</html>

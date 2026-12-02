@@ -1,6 +1,7 @@
 {
   "app": {
     "title": "ESP32-S3 Bench Guide",
+    "description": "Learn the ESP32-S3 hands-on: labs you wire and flash, live simulators, a 3D board and pinout, the firmware explained line by line, and a readable datasheet.",
     "loading": "Loading the bench guide…",
     "loadingSettings": "Loading settings…"
   },
@@ -25,7 +26,7 @@
     "new": "New"
   },
   "titles": {
-    "labs": "Labs · ESP32-S3 Bench Guide",
+    "home": "ESP32-S3 Bench Guide · Hands-on labs, simulators and pinout",
     "lesson": "{{id}} · {{title}} · ESP32-S3 Bench Guide",
     "code": "{{id}} code · {{title}} · ESP32-S3 Bench Guide",
     "parts": "Parts library · ESP32-S3 Bench Guide",

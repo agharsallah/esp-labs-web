@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { localeInUrl, searchWithLocale } from "./url-locale";
+import { localeHref, localeInUrl, searchWithLocale } from "./url-locale";
 
 describe("localeInUrl", () => {
   it("reads ?lang from the hash route, then from the page URL", () => {
@@ -18,5 +18,19 @@ describe("searchWithLocale", () => {
   it("sets the language and keeps the other parameters", () => {
     expect(searchWithLocale("?variant=b&lang=fr", "de")).toBe("?variant=b&lang=de");
     expect(searchWithLocale("", "zh")).toBe("?lang=zh");
+  });
+});
+
+describe("localeHref", () => {
+  it("puts the language before the hash, and leaves the source language bare", () => {
+    expect(localeHref("https://x.dev/guide/", "fr")).toBe("https://x.dev/guide/?lang=fr");
+    expect(localeHref("https://x.dev/guide/", "zh-TW")).toBe("https://x.dev/guide/?lang=zh-TW");
+    expect(localeHref("https://x.dev/", "en")).toBe("https://x.dev/");
+  });
+
+  it("drops the query and the route the page was opened at", () => {
+    expect(localeHref("https://x.dev/?lang=de&utm=a#/lessons/02?lang=de", "ja")).toBe(
+      "https://x.dev/?lang=ja",
+    );
   });
 });

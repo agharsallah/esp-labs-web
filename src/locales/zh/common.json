@@ -1,6 +1,7 @@
 {
   "app": {
     "title": "ESP32-S3 工作台指南",
+    "description": "动手学习 ESP32-S3：亲手接线和烧录的实验、实时模拟器、带引脚图的 3D 开发板、逐行讲解的固件，以及易读的数据手册。",
     "loading": "正在加载工作台指南…",
     "loadingSettings": "正在加载设置…"
   },
@@ -25,7 +26,7 @@
     "new": "新"
   },
   "titles": {
-    "labs": "实验 · ESP32-S3 工作台指南",
+    "home": "ESP32-S3 工作台指南 · 动手实验、模拟器与引脚图",
     "lesson": "{{id}} · {{title}} · ESP32-S3 工作台指南",
     "code": "{{id}} 代码 · {{title}} · ESP32-S3 工作台指南",
     "parts": "元件库 · ESP32-S3 工作台指南",

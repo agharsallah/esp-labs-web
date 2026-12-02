@@ -147,6 +147,7 @@ pnpm check            # typecheck + lint + tests
 pnpm i18n:extract     # regenerate the English content catalogues after editing lessons
 pnpm build            # static bundle in dist/ (relative paths: serve it from any folder)
 pnpm preview          # serve dist/ locally (browsers will not run module scripts from file://)
+pnpm art              # re-render the icons and link preview into public/ (needs rsvg-convert and Chrome)
 ```
 
 ## Configuration
@@ -161,6 +162,7 @@ Copy `.env.example` to `.env` to override:
 | `FIRMWARE_DIR`         | `../esp-labs`                                         | Build time only: the firmware checkout the code reader shows  |
 | `REFERENCE_FILE`       | `docs-llm/esp32-s3/ESP32-S3_REFERENCE.md`             | Build time only: Espressif's reference (with its `images/`) for the datasheet reader and book; absent, they are off |
 | `VITE_REFERENCE_URL`   | `./reference/`                                        | Where the reference sections are read (set to `""` when there is no reference) |
+| `SITE_URL`             | `https://esp-labs-web.vercel.app/`                    | Build time only: the public address used by link previews, hreflang, `robots.txt` and `sitemap.xml` |
 
 ## Deploy to Vercel
 
@@ -212,6 +214,7 @@ Web Analytics (`@vercel/analytics`) and Speed Insights (`@vercel/speed-insights`
 | `src/styles/tokens.css`     | Every colour, font and radius; light and dark themes                                                                 |
 | `tools/firmware/`           | Reads `esp-labs` and ships each env's code as JSON (Vite plugin)                                                   |
 | `tools/reference/`          | Splits the reference into typed sections and emits them as JSON (Vite plugin, only when `REFERENCE_FILE` exists)     |
+| `tools/seo/`                | Title, description, link previews, hreflang, structured data, `robots.txt`, `sitemap.xml`, the manifest and the icon art (`site.ts` holds the facts) |
 | `docs-llm/`                 | Offline React, React Router and TanStack Query docs used to build this (fetched, git-ignored)                        |
 
 </details>

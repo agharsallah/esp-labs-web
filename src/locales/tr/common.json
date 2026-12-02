@@ -1,6 +1,7 @@
 {
   "app": {
     "title": "ESP32-S3 Tezgâh Rehberi",
+    "description": "ESP32-S3'ü uygulayarak öğren: kablolayıp yüklediğin laboratuvarlar, canlı simülatörler, pin şemalı 3D kart, satır satır açıklanan firmware ve okunur bir veri sayfası.",
     "loading": "Tezgâh rehberi yükleniyor…",
     "loadingSettings": "Ayarlar yükleniyor…"
   },
@@ -25,7 +26,7 @@
     "new": "Yeni"
   },
   "titles": {
-    "labs": "Deneyler · ESP32-S3 Tezgâh Rehberi",
+    "home": "ESP32-S3 Tezgâh Rehberi · Uygulamalı laboratuvarlar, simülatörler ve pin şeması",
     "lesson": "{{id}} · {{title}} · ESP32-S3 Tezgâh Rehberi",
     "code": "{{id}} kodu · {{title}} · ESP32-S3 Tezgâh Rehberi",
     "parts": "Parça kütüphanesi · ESP32-S3 Tezgâh Rehberi",

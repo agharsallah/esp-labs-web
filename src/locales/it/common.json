@@ -1,6 +1,7 @@
 {
   "app": {
     "title": "Guida da banco ESP32-S3",
+    "description": "Impara l'ESP32-S3 con la pratica: laboratori da cablare e flashare, simulatori dal vivo, una scheda 3D con il pinout, il firmware spiegato riga per riga e un datasheet leggibile.",
     "loading": "Caricamento della guida da banco…",
     "loadingSettings": "Caricamento delle impostazioni…"
   },
@@ -25,7 +26,7 @@
     "new": "Nuovo"
   },
   "titles": {
-    "labs": "Lab · Guida da banco ESP32-S3",
+    "home": "Guida da banco ESP32-S3 · Laboratori pratici, simulatori e pinout",
     "lesson": "{{id}} · {{title}} · Guida da banco ESP32-S3",
     "code": "Codice {{id}} · {{title}} · Guida da banco ESP32-S3",
     "parts": "Libreria dei componenti · Guida da banco ESP32-S3",

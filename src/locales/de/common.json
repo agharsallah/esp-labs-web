@@ -1,6 +1,7 @@
 {
   "app": {
     "title": "ESP32-S3 Bench Guide",
+    "description": "Lerne den ESP32-S3 in der Praxis: Labs zum Verdrahten und Flashen, Live-Simulatoren, ein 3D-Board mit Pinbelegung, die Firmware Zeile für Zeile erklärt und ein lesbares Datenblatt.",
     "loading": "Lade den Bench-Guide…",
     "loadingSettings": "Lade Einstellungen…"
   },
@@ -25,7 +26,7 @@
     "new": "Neu"
   },
   "titles": {
-    "labs": "Labs · ESP32-S3 Bench Guide",
+    "home": "ESP32-S3 Bench Guide · Praxis-Labs, Simulatoren und Pinbelegung",
     "lesson": "{{id}} · {{title}} · ESP32-S3 Bench Guide",
     "code": "{{id}}-Code · {{title}} · ESP32-S3 Bench Guide",
     "parts": "Bauteil-Bibliothek · ESP32-S3 Bench Guide",

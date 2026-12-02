@@ -1,6 +1,7 @@
 {
   "app": {
     "title": "Guide d'établi ESP32-S3",
+    "description": "Apprends l'ESP32-S3 par la pratique : des labs à câbler et flasher, des simulateurs en direct, une carte 3D et son brochage, le firmware expliqué ligne par ligne et une fiche technique lisible.",
     "loading": "Chargement du guide d'établi…",
     "loadingSettings": "Chargement des réglages…"
   },
@@ -25,7 +26,7 @@
     "new": "Nouveau"
   },
   "titles": {
-    "labs": "Labos · Guide d'établi ESP32-S3",
+    "home": "Guide d'établi ESP32-S3 · Labs pratiques, simulateurs et brochage",
     "lesson": "{{id}} · {{title}} · Guide d'établi ESP32-S3",
     "code": "Code {{id}} · {{title}} · Guide d'établi ESP32-S3",
     "parts": "Bibliothèque de pièces · Guide d'établi ESP32-S3",

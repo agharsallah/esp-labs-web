@@ -7,6 +7,12 @@ import { defineConfig } from "vitest/config";
 import { contributorsPlugin } from "./tools/contributors/vite-plugin.ts";
 import { firmwarePlugin } from "./tools/firmware/vite-plugin.ts";
 import { referencePlugin } from "./tools/reference/vite-plugin.ts";
+import { webManifest } from "./tools/seo/head.ts";
+import { SITE, siteUrl } from "./tools/seo/site.ts";
+import { seoPlugin } from "./tools/seo/vite-plugin.ts";
+
+// SITE_URL: where the guide is served, for link previews, hreflang and the sitemap (tools/seo).
+const siteFor = (mode: string) => ({ ...SITE, url: siteUrl(loadEnv(mode, process.cwd(), "").SITE_URL) });
 
 // React Compiler memoizes components and hooks at build time, so the code stays free of
 // hand-written useMemo/useCallback. `base: "./"` keeps every asset URL relative: the build
@@ -35,17 +41,23 @@ export default defineConfig(({ mode }) => ({
     }),
     // The about dialog thanks the repo's contributors, fetched from GitHub when the build starts.
     contributorsPlugin({ repo: "agharsallah/esp-labs-web" }),
+    // Title, description, link previews, hreflang, structured data, robots.txt and sitemap.xml.
+    seoPlugin({ site: siteFor(mode) }),
     // Offline: a service worker precaches the app (every route, lesson, widget and language), the
     // lab code, the bench data and the reference text (~0.9 MB gzipped). The reference figures
     // (10 MB of PNG) and the fonts are cached the first time they are shown.
     // `prompt`: a new deploy waits for the reader's "Reload" (features/offline), never mid-lesson.
+    // The manifest makes the guide installable; its icons are precached, the link preview is not.
     VitePWA({
       registerType: "prompt",
       injectRegister: false,
-      manifest: false,
+      manifest: webManifest(siteFor(mode)),
       workbox: {
         globPatterns: [
           "index.html",
+          // The manifest's icons are added by the plugin; these two are only in index.html.
+          "favicon.ico",
+          "apple-touch-icon.png",
           "assets/**/*.{js,css}",
           "firmware/*.json",
           "reference/index.json",

@@ -3,7 +3,7 @@ import { isLocaleChoice, LOCALE_INFO, LOCALES, matchLocale, resolveLocale } from
 
 describe("matchLocale", () => {
   it("takes the first supported language, ignoring region and case", () => {
-    expect(matchLocale(["pt-BR", "fr-CA", "de"])).toBe("fr");
+    expect(matchLocale(["pt-BR", "fr-CA", "de"])).toBe("pt-BR");
     expect(matchLocale(["zh-CN"])).toBe("zh");
     expect(matchLocale(["ZH-tw"])).toBe("zh-TW");
     expect(matchLocale(["zh-Hant-HK"])).toBe("zh-TW");
@@ -14,7 +14,8 @@ describe("matchLocale", () => {
 
   it("falls back to English", () => {
     expect(matchLocale([])).toBe("en");
-    expect(matchLocale(["pt", "ko"])).toBe("en");
+    expect(matchLocale(["pt", "ko"])).toBe("pt-BR");
+    expect(matchLocale(["ko", "xx"])).toBe("en");
   });
 });
 
@@ -34,6 +35,7 @@ describe("LOCALE_INFO", () => {
   it("rejects unknown choices", () => {
     expect(isLocaleChoice("auto")).toBe(true);
     expect(isLocaleChoice("pt")).toBe(false);
+    expect(isLocaleChoice("pt-BR")).toBe(true);
     expect(isLocaleChoice(3)).toBe(false);
   });
 });

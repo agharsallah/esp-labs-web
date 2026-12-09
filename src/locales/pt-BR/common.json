@@ -1,0 +1,249 @@
+{
+  "app": {
+    "title": "Guia de bancada ESP32-S3",
+    "loading": "Carregando o guia de bancada…",
+    "loadingSettings": "Carregando as configurações…"
+  },
+  "language": {
+    "label": "Idioma",
+    "auto": "Automático",
+    "autoHint": "Segue seu navegador: {{name}}",
+    "button": "Idioma: {{name}}. Mudar idioma"
+  },
+  "layout": {
+    "skip": "Pular para o conteúdo",
+    "loading": "Carregando",
+    "brand": "ESP32-S3 <part>guia de bancada</part>",
+    "sections": "Seções",
+    "nav": {
+      "labs": "Labs",
+      "chip": "Datasheet",
+      "settings": "Configurações"
+    },
+    "footnote": "A pinagem segue a DevKitC-1 v1.0 da Espressif. Os clones são quase idênticos, mas os nomes impressos na sua placa sempre vencem. Suas marcações ficam salvas só neste navegador.",
+    "partsLink": "A biblioteca de peças",
+    "new": "Novo"
+  },
+  "titles": {
+    "home": "Guia de bancada ESP32-S3 · Labs práticos, simuladores e pinout",
+    "lesson": "{{id}} · {{title}} · Guia de bancada ESP32-S3",
+    "code": "Código {{id}} · {{title}} · Guia de bancada ESP32-S3",
+    "parts": "Biblioteca de peças · Guia de bancada ESP32-S3",
+    "settings": "Configurações · Guia de bancada ESP32-S3",
+    "chip": "{{page}} · Datasheet · Guia de bancada ESP32-S3"
+  },
+  "routeError": {
+    "code": "Erro",
+    "notFound": "Nada neste pino.",
+    "failed": "Esta página parou de funcionar.",
+    "unknown": "Algo deu errado.",
+    "back": "Voltar para sua lição",
+    "reasons": {
+      "noPage": "Página não encontrada",
+      "noTheme": "Não existe tema chamado “{{id}}”",
+      "noLesson": "Não existe lição chamada “{{id}}”",
+      "plannedLesson": "A lição {{id}} está planejada, mas ainda não foi escrita",
+      "noBlock": "Não existe bloco chamado “{{id}}”"
+    }
+  },
+  "codeRoute": {
+    "none": "Esta lição prepara suas ferramentas: ainda não há programa para a placa. O primeiro código para ler está na lição 01."
+  },
+  "tracks": {
+    "intro": {
+      "title": "Introdução",
+      "blurb": "Ferramentas, primeiro programa, primeiro circuito"
+    },
+    "display": {
+      "title": "Tela e entrada",
+      "blurb": "A tela de 1,9″ e os botões"
+    },
+    "wifi": {
+      "title": "Wi-Fi",
+      "blurb": "Escanear, conectar, servir páginas, atualizar pelo ar"
+    },
+    "rfid": {
+      "title": "RFID e NFC",
+      "blurb": "Cartões, tags e o campo de 13,56 MHz"
+    },
+    "sensors": {
+      "title": "Sensores",
+      "blurb": "Temperatura, ar e movimento por I2C"
+    },
+    "ble": {
+      "title": "Bluetooth LE",
+      "blurb": "Escutar, parear, controlar: celulares, teclados, música"
+    },
+    "sound": {
+      "title": "Som",
+      "blurb": "Ouvir, medir, bater palma, gravar, ver o tom, tocar"
+    }
+  },
+  "states": {
+    "legend": "O que as marcações significam",
+    "done": {
+      "label": "feito por você",
+      "hint": "todos os passos marcados"
+    },
+    "works": {
+      "label": "roda na placa",
+      "hint": "confirmado na placa de verdade"
+    },
+    "built": {
+      "label": "compilado, não gravado",
+      "hint": "o firmware compila; teste na sua placa"
+    },
+    "planned": {
+      "label": "planejado",
+      "hint": "no roteiro, ainda não escrito"
+    }
+  },
+  "stepper": {
+    "label": "Lições deste tema",
+    "state": ", {{state}}"
+  },
+  "trackNav": {
+    "label": "Temas",
+    "soon": "em breve",
+    "count": "{{working}}/{{total}}",
+    "plannedTitle": "{{title}}: {{blurb}} (planejado)",
+    "working": "{{title}}: {{working}} de {{total}} funcionando",
+    "loading": "{{title}}: carregando"
+  },
+  "theme": {
+    "label": "Tema de cores",
+    "system": "Automático",
+    "light": "Claro",
+    "dark": "Escuro"
+  },
+  "board": {
+    "label": "Pinagem da placa",
+    "legend": {
+      "label": "Legenda",
+      "used": "usado nesta lição",
+      "safe": "GPIO seguro",
+      "avoid": "evite",
+      "power": "alimentação",
+      "ground": "terra",
+      "button": "entrada de botão",
+      "rfid": "RC522"
+    },
+    "between": {
+      "title": "Entre lições",
+      "close": "<code>Ctrl+C</code> fecha o monitor só no Mac. A placa continua rodando.",
+      "unplug": "Desconecte o USB: é isso que para o programa e a tela",
+      "rewire": "Refaça as ligações com tudo desligado",
+      "check": "Confira se o VCC está no 3V3, sem pontas soltas",
+      "flash": "Conecte e grave a próxima lição",
+      "warning": "Nunca desconecte durante <code>Writing at 0x…</code>. Um pino vai mudar de saída para entrada? Grave primeiro, ligue depois."
+    },
+    "pinout": {
+      "title": "Pinagem da ESP32-S3 DevKitC",
+      "use": "{{role}} no {{pin}}",
+      "uses": "Esta lição usa: {{uses}}.",
+      "none": "Esta lição não usa pinos do conector."
+    }
+  },
+  "ui": {
+    "backToTop": "Voltar ao topo",
+    "copy": {
+      "label": "Copiar comando: {{command}}",
+      "idle": "Copiar",
+      "copied": "Copiado",
+      "selected": "Selecionado"
+    },
+    "errorBoundary": {
+      "message": "<b>{{name}}</b> parou de funcionar: {{message}}",
+      "retry": "Tentar de novo"
+    },
+    "terminal": {
+      "label": "Monitor serial simulado",
+      "placeholder": "digite um comando e aperte Enter",
+      "command": "Comando"
+    },
+    "stage": {
+      "toolbar": "Girar e ampliar a vista 3D",
+      "turnLeft": "Girar para a esquerda",
+      "turnRight": "Girar para a direita",
+      "zoomOut": "Diminuir zoom",
+      "zoomIn": "Aumentar zoom",
+      "recenter": "Voltar à vista inicial",
+      "hint": "arraste para girar · aperte para ampliar",
+      "loading": "Carregando a vista 3D…",
+      "failed": "A vista 3D não conseguiu começar neste navegador (ela precisa de WebGL). {{fallback}}"
+    },
+    "sequence": {
+      "flow": "Qual fluxo",
+      "playback": "Reprodução",
+      "back": "◀ Voltar",
+      "play": "▶ Reproduzir",
+      "pause": "❚❚ Pausar",
+      "next": "Próximo ▶",
+      "frame": "quadro {{frame}}",
+      "label_one": "Diagrama de sequência: {{lanes}}. {{count}} passo; o texto abaixo explica o atual.",
+      "label_many": "Diagrama de sequência: {{lanes}}. {{count}} passos; o texto abaixo explica o atual.",
+      "label_other": "Diagrama de sequência: {{lanes}}. {{count}} passos; o texto abaixo explica o atual.",
+      "step": {
+        "self": "Passo {{step}} de {{total}} · {{from}}",
+        "call": "Passo {{step}} de {{total}} · {{from}} → {{to}}",
+        "selfTimed": "Passo {{step}} de {{total}} · {{from}} · cerca de {{duration}}",
+        "callTimed": "Passo {{step}} de {{total}} · {{from}} → {{to}} · cerca de {{duration}}"
+      }
+    }
+  },
+  "charts": {
+    "showTable": "Mostrar como tabela",
+    "hideTable": "Ocultar tabela",
+    "item": "Item",
+    "value": "Valor",
+    "valueIn": "Valor ({{unit}})",
+    "min": "Mín.",
+    "typical": "Típico",
+    "max": "Máx.",
+    "start": "Início",
+    "end": "Fim",
+    "size": "Tamanho",
+    "region": "Região",
+    "from": "De",
+    "to": "Para",
+    "via": "Via",
+    "state": "Estado",
+    "count": "Contagem",
+    "keeps": "Continua em",
+    "gain": "×{{ratio}} menos",
+    "none": "Ainda não usado",
+    "highlight": "Destacado",
+    "warn": "Cuidado",
+    "yes": "Sim",
+    "outOf": "{{value}} de {{max}}"
+  },
+  "offline": {
+    "ready": "O guia está salvo neste aparelho: agora funciona offline.",
+    "offline": "Você está offline. Todas as lições continuam funcionando; figuras de referência que você ainda não abriu precisam de conexão.",
+    "update": "Uma nova versão do guia está pronta.",
+    "reload": "Recarregar",
+    "later": "Depois",
+    "dismiss": "OK"
+  },
+  "about": {
+    "button": "Sobre",
+    "open": "Sobre este guia",
+    "title": "Sobre",
+    "close": "Fechar",
+    "tagline": "O que isto é, e o que não é.",
+    "intro": "Um guia gratuito e aberto do <b>ESP32-S3</b>: labs práticos para ligar e gravar em uma DevKitC-1 de verdade, simuladores para testar sem placa, placa e pinagem em 3D, um leitor que explica o firmware linha por linha e o datasheet do chip em linguagem acessível.",
+    "disclaimer": "Este é um projeto independente e não oficial, sem afiliação nem endosso da Espressif. Cada lab é compilado e executado em uma placa de verdade, mas ligações, pinagens e números são revisados, nunca garantidos: os nomes impressos na sua placa e os documentos da Espressif sempre vencem.",
+    "feedback": "Viu um erro ou quer um lab novo? <issues>Uma issue no GitHub</issues> é o jeito mais rápido de corrigir.",
+    "madeBy": "Feito por <b>Abderrahmen Gharsallah (Abdu)</b>.",
+    "thanks": "Com ajuda destas pessoas contribuidoras no GitHub:",
+    "allContributors": "Todas as pessoas que contribuíram",
+    "connect": "Diga oi e vamos nos conectar:",
+    "links": {
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "x": "X",
+      "coffee": "Pague um café"
+    },
+    "newTab": "(abre em uma nova aba)"
+  }
+}

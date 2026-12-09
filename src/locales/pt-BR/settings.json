@@ -1,0 +1,109 @@
+{
+  "page": {
+    "eyebrow": "Configurações",
+    "heading": "Deixe o guia do seu jeito",
+    "lead": "Salvo só neste navegador. Cada mudança vale na hora."
+  },
+  "language": {
+    "heading": "Idioma",
+    "hint": "Lições, explicações e a interface. Código, comandos e o que a placa imprime continuam em inglês."
+  },
+  "levels": {
+    "heading": "Quão fundo ir",
+    "beginner": {
+      "label": "Iniciante",
+      "blurb": "O tour curto dos arquivos do próprio lab, palavras simples e termos novos de C++ apresentados um de cada vez."
+    },
+    "explorer": {
+      "label": "Explorador",
+      "blurb": "Todas as paradas de todos os arquivos do lab, com o código da biblioteca compartilhada a um toque."
+    },
+    "deep": {
+      "label": "Mergulho profundo",
+      "blurb": "Tudo, incluindo a história precisa por trás de cada parada e palavra: tipos, tempos e memória."
+    }
+  },
+  "views": {
+    "heading": "Como o leitor de código aparece",
+    "simple": {
+      "label": "Simples",
+      "blurb": "Um cartão, um botão. O código, sua explicação e Próximo: nada mais na tela."
+    },
+    "full": {
+      "label": "Completa",
+      "blurb": "Todas as ferramentas à mão: arquivos, mapa, glossário, anel de progresso, cartões de palavras e modo foco."
+    }
+  },
+  "learning": {
+    "heading": "Aprendizado",
+    "guessFirst": "Adivinhe primeiro",
+    "guessFirstHint": "Cada parada do tour pergunta o que você acha que o código faz antes de contar. Adivinhar ajuda a fixar.",
+    "hints": "Dicas de C++",
+    "hintsHint": "Palavras novas ganham um cartãozinho na primeira vez; palavras conhecidas continuam sublinhadas.",
+    "hintChoices": {
+      "pop": "Apresentar cada palavra nova",
+      "underline": "Só sublinhar",
+      "off": "Desligado"
+    },
+    "pace": "Ritmo linha por linha",
+    "paceHint": "Quanto tempo “Reproduzir” fica em cada linha.",
+    "paces": {
+      "slow": "Lento",
+      "normal": "Normal",
+      "fast": "Rápido"
+    }
+  },
+  "code": {
+    "heading": "Exibição do código",
+    "size": "Tamanho do texto",
+    "sizeLabel": "Tamanho do texto do código",
+    "sizes": {
+      "s": "Pequeno",
+      "m": "Médio",
+      "l": "Grande"
+    },
+    "lineNumbers": "Números das linhas",
+    "wrap": "Quebrar linhas longas",
+    "wrapHint": "Útil no celular: sem rolagem para o lado.",
+    "comments": "Suavizar comentários",
+    "commentsHint": "Apaga um pouco as anotações de quem programou para o código se destacar.",
+    "fold": "Dobrar dados longos",
+    "foldHint": "Tabelas longas e páginas web embutidas viram uma linha até você abri-las."
+  },
+  "look": {
+    "heading": "Visual e movimento",
+    "theme": "Tema de cores",
+    "motion": "Movimento",
+    "motionHint": "O modo calmo reduz deslizamentos e pulsações em tudo, inclusive nos simuladores.",
+    "motions": {
+      "system": "Seguir meu aparelho",
+      "calm": "Calmo"
+    }
+  },
+  "preview": {
+    "label": "Prévia",
+    "code": "Prévia da vista do código"
+  },
+  "progress": {
+    "heading": "Seu progresso",
+    "words_one": "<b>{{met}}</b> de {{count}} palavra de C++ conhecida",
+    "words_many": "<b>{{met}}</b> de {{count}} palavras de C++ conhecidas",
+    "words_other": "<b>{{met}}</b> de {{count}} palavras de C++ conhecidas",
+    "labs_one": "<b>{{count}}</b> lab com código lido",
+    "labs_many": "<b>{{count}}</b> labs com código lido",
+    "labs_other": "<b>{{count}}</b> labs com código lido",
+    "forgetReading": {
+      "label": "Esquecer o código que li",
+      "confirm": "Sim, esquecer o código que li"
+    },
+    "forgetWords": {
+      "label": "Esquecer as palavras que conheci",
+      "confirm": "Sim, esquecer as palavras que conheci"
+    },
+    "reset": {
+      "label": "Redefinir estas configurações",
+      "confirm": "Sim, redefinir estas configurações"
+    },
+    "keep": "Manter"
+  }
+}

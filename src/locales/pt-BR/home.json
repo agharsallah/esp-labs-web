@@ -1,0 +1,113 @@
+{
+  "hero": {
+    "kicker": "ESP32-S3 · N16R8 · guia de bancada",
+    "title": "ESP32 <part>Labs</part>",
+    "motto": {
+      "wire": "Ligue",
+      "flash": "Grave",
+      "watch": "Observe",
+      "read": "Leia o código"
+    }
+  },
+  "hud": {
+    "title": "Labs funcionando",
+    "strip": "Todos os labs, por tema",
+    "works": "na placa",
+    "done": "feito por você",
+    "built": "pronto para testar"
+  },
+  "continue": {
+    "resumed": "Continue de onde parou",
+    "start": "Comece aqui",
+    "continue": "Continuar o lab",
+    "open": "Abrir o lab",
+    "code": "Ler o código"
+  },
+  "kit": {
+    "title": "O que tem na sua bancada?",
+    "intro": "Marque as peças que você tem ou procure por elas: os labs que você pode montar acendem, e os que estão a uma peça de distância mostram o que adicionar.",
+    "basics": "Todo lab: a placa e um cabo USB-C de dados",
+    "search": {
+      "label": "Procurar as peças",
+      "placeholder": "Procure uma peça: tela, RC522, microfone…",
+      "none": "Nenhuma peça combina com “{{query}}”."
+    },
+    "all": "Tenho todas",
+    "clear": "Limpar",
+    "parts": "Peças que você talvez tenha",
+    "usedIn_one": "usado em {{count}} lab",
+    "usedIn_many": "usado em {{count}} labs",
+    "usedIn_other": "usado em {{count}} labs",
+    "readout": "<b>{{ready}}</b><small>/{{total}}</small><span>labs que você pode montar agora</span>",
+    "ready_one": "Pronto para montar: {{count}} lab",
+    "ready_many": "Pronto para montar: {{count}} labs",
+    "ready_other": "Pronto para montar: {{count}} labs",
+    "near_one": "A uma peça de distância: {{count}} lab",
+    "near_many": "A uma peça de distância: {{count}} labs",
+    "near_other": "A uma peça de distância: {{count}} labs",
+    "fewer": "Mostrar menos",
+    "add": "adicionar {{part}}",
+    "far_one": "{{count}} lab a mais precisa de duas peças ou mais.",
+    "far_many": "{{count}} labs a mais precisam de duas peças ou mais.",
+    "far_other": "{{count}} labs a mais precisam de duas peças ou mais.",
+    "items": {
+      "led": "LED + resistor de 220–330 Ω",
+      "tft": "Tela ST7789 de 1,9″",
+      "button": "Botão",
+      "rc522": "Leitor de cartões RC522",
+      "tags": "Cartão e chaveiro MIFARE",
+      "wifi": "Rede Wi-Fi de 2,4 GHz",
+      "phone": "Smartphone (Bluetooth)",
+      "ky037": "Microfone analógico KY-037",
+      "inmp441": "Microfone I²S INMP441",
+      "amp": "Amplificador MAX98357A + alto-falante",
+      "keyboard": "Teclado ou mouse Bluetooth"
+    }
+  },
+  "board": {
+    "title": "Conheça a placa",
+    "intro": "Seis peças que você vai usar lab após lab. Arraste a placa para girar; escolha uma peça para acendê-la e ver quais labs a usam.",
+    "model": "Modelo 3D da ESP32-S3 DevKitC-1: o módulo com sua antena, duas portas USB-C, botões BOOT e RST, o LED RGB e duas fileiras de pinos. Arraste para girar.",
+    "fallback": "Cada peça é descrita nos cartões.",
+    "usedIn": "Usado em ",
+    "more_one": "+{{count}} lab",
+    "more_many": "+{{count}} labs",
+    "more_other": "+{{count}} labs",
+    "parts": {
+      "usb": {
+        "title": "Portas USB-C",
+        "text": "COM grava a placa e carrega o monitor serial. USB é a porta própria do S3."
+      },
+      "buttons": {
+        "title": "BOOT e RST",
+        "text": "RST reinicia seu programa. BOOT é o GPIO 0: um botão livre depois que a placa roda."
+      },
+      "rgb": {
+        "title": "LED RGB",
+        "text": "Um WS2812 no GPIO 48: 16 milhões de cores a partir de um único pino de dados."
+      },
+      "module": {
+        "title": "Módulo ESP32-S3",
+        "text": "Dois núcleos de 240 MHz, 16 MB de flash e 8 MB de PSRAM sob a tampa metálica."
+      },
+      "antenna": {
+        "title": "Antena PCB",
+        "text": "Wi-Fi 4 e Bluetooth 5 saem deste zigue-zague de cobre: mantenha-o longe de metal."
+      },
+      "headers": {
+        "title": "Pinos do conector",
+        "text": "44 pinos: 3V3, 5V, GND e os GPIO onde você liga telas, leitores e microfones."
+      }
+    },
+    "goInside": "Entrar no chip"
+  },
+  "map": {
+    "title": "Todos os labs"
+  },
+  "track": {
+    "planned": "planejado",
+    "working": "<b>{{working}}</b>/{{total}}<span> funcionando</span>",
+    "state": ", {{state}}",
+    "loading": "Carregando…"
+  }
+}

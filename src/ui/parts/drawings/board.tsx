@@ -216,6 +216,28 @@ export function Sensor() {
   );
 }
 
+export function Mpu6050() {
+  // GY-521 breakout: blue PCB, the small QFN gyro chip in the middle, 4-pin header on one edge.
+  const pins = [-6, -2, 2, 6];
+  return (
+    <>
+      <Shadow rx={18} y={47} />
+      {pins.map((y) => (
+        <Wire key={`leg${y}`} d={line([-11, y, 0], [-11, y, -5])} hue="gold" w={1.1} />
+      ))}
+      <Solid b={box(-11, -11, 0, 22, 22, 1.6)} hue="blue" />
+      {pins.map((y) => (
+        <Face key={`p${y}`} d={disc(-11, y, 1.6, 0.9)} hue="gold" t="lit" />
+      ))}
+      <Solid b={box(-3.5, -3.5, 1.6, 7, 7, 1.6)} hue="metal" />
+      <Face d={disc(0, 0, 3.2, 1.4)} hue="plastic" t="deep" />
+      <Solid b={box(4, -8, 1.6, 4, 2, 1)} hue="white" />
+      <Solid b={box(4, -5.5, 1.6, 4, 2, 1)} hue="white" />
+      <Solid b={box(4, 3, 1.6, 4, 5, 1.2)} hue="metal" />
+    </>
+  );
+}
+
 export function Knob() {
   const [cx, cy] = at(0, 0, 14);
   return (

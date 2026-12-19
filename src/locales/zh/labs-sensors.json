@@ -1,0 +1,12 @@
+{
+  "imu": {
+    "diagram": "ESP32-S3 开发板接 MPU6050：SDA 接 GPIO 8，SCL 接 GPIO 9",
+    "caption": "倾斜开发板。roll 和 pitch 会跟着变；超过 30° 时 LED 变红。",
+    "preset": {
+      "level": "放平",
+      "right": "向右滚",
+      "up": "抬头",
+      "tipped": "歪倒"
+    }
+  }
+}

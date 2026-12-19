@@ -18,6 +18,7 @@ export const KIT_ITEMS = [
   { id: "inmp441", part: "mic" },
   { id: "amp", part: "speaker" },
   { id: "keyboard", part: "keyboard" },
+  { id: "mpu6050", part: "mpu6050" },
 ] as const satisfies readonly { id: string; part: PartName }[];
 
 export type KitItemId = (typeof KIT_ITEMS)[number]["id"];
@@ -59,6 +60,7 @@ export const LESSON_KIT: Readonly<Record<string, LessonKit<KitItemId>>> = {
   S6: { need: [SCREEN, MIC], optional: ["amp", "led"] },
   S7: { need: [SCREEN, ["amp"]] },
   S8: { need: [SCREEN, ["inmp441"], ["amp"]] },
+  M1: { need: [["mpu6050"]] },
 };
 
 const NOTHING: LessonKit<KitItemId> = { need: [] };

@@ -50,6 +50,7 @@ export const LESSON_PART: Readonly<Record<string, PartName>> = {
   S6: "gamepad",
   S7: "speaker",
   S8: "knob",
+  M1: "mpu6050",
 };
 
 /** A lesson's part, falling back to its theme's. */

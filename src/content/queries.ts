@@ -12,6 +12,7 @@ const LOADERS: Partial<Record<TrackId, LessonLoader>> = {
   display: () => import("./lessons/display").then((m) => m.displayLessons),
   wifi: () => import("./lessons/wifi").then((m) => m.wifiLessons),
   rfid: () => import("./lessons/rfid").then((m) => m.rfidLessons),
+  sensors: () => import("./lessons/sensors").then((m) => m.sensorsLessons),
   ble: () => import("./lessons/ble").then((m) => m.bleLessons),
   sound: () => import("./lessons/sound").then((m) => m.soundLessons),
 };

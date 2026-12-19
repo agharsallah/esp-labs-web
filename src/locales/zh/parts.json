@@ -45,6 +45,7 @@
     "cassette": "磁带录音机",
     "equalizer": "频谱条",
     "gamepad": "游戏手柄",
-    "speaker": "扬声器"
+    "speaker": "扬声器",
+    "mpu6050": "MPU6050 陀螺仪模块"
   }
 }

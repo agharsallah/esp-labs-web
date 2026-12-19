@@ -1,0 +1,46 @@
+.sim {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.stage {
+  background: var(--bg);
+  border-radius: var(--radius-m);
+  padding: 8px;
+}
+.stage svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.boardLabel {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  fill: var(--ink);
+}
+.pinLabel {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  fill: var(--muted);
+}
+.raw {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  fill: var(--ink);
+}
+.presets {
+  margin-top: 8px;
+}
+
+.moduleLabel {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 600;
+  fill: var(--silk);
+}
+
+.wire {
+  fill: none;
+  stroke-linecap: round;
+}

@@ -21,6 +21,7 @@ export const LAB_NAMESPACES = [
   "labs-rfid",
   "labs-ble",
   "labs-sound",
+  "labs-sensors",
 ] as const;
 
 /** Loaded on demand, with the lazily loaded pages that use them. */

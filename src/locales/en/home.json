@@ -57,7 +57,8 @@
       "ky037": "KY-037 analog microphone",
       "inmp441": "INMP441 I²S microphone",
       "amp": "MAX98357A amp + speaker",
-      "keyboard": "Bluetooth keyboard or mouse"
+      "keyboard": "Bluetooth keyboard or mouse",
+      "mpu6050": "MPU6050 6-axis gyro (GY-521)"
     }
   },
   "board": {

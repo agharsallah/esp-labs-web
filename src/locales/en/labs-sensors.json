@@ -1,0 +1,12 @@
+{
+  "imu": {
+    "diagram": "ESP32-S3 board wired to an MPU6050: SDA to GPIO 8, SCL to GPIO 9",
+    "caption": "Tilt the board. roll and pitch follow; the LED turns red past 30°.",
+    "preset": {
+      "level": "Level",
+      "right": "Roll right",
+      "up": "Nose up",
+      "tipped": "Tipped over"
+    }
+  }
+}
